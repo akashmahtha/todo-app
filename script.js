@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function liCreation(taskObj, index) {
 
-        let li = document.createElement("li");
+        // let li = document.createElement("li");
         li.textContent = taskObj.task;
 
    
